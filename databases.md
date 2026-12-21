@@ -2,6 +2,7 @@
 layout: default
 title: Databases
 ---
+{% include navigation.html %}
 
 [← Return to Portfolio](index.html)
 
