@@ -2,6 +2,7 @@
 layout: default
 title: Software Engineering and Design
 ---
+{% include navigation.html %}
 
 [← Return to Portfolio](index.html)
 
