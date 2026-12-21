@@ -44,7 +44,10 @@ The enhancements include:
 
 ### Application Demonstration
 
-
+![Image description](assets/images/dashboard.png)
+![Image description](assets/images/animal_filter.png)
+![Image description](assets/images/age_filter.png)
+![Image description](assets/images/chart_map.png)
 
 ### Source Code
 
