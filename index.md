@@ -2,6 +2,7 @@
 layout: default
 title: Home
 ---
+{% include navigation.html %}
 
 # Computer Science Portfolio
 
