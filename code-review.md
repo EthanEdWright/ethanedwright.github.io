@@ -46,7 +46,7 @@ primary categories of the Computer Science capstone.
 
 ## Referenced Artifacts
 
-- [Original CS 340 Dashboard](https://github.com/EthanEdWright/ethanedwright.github.io/tree/main/artifacts/CS499_EnhancementOne/original-working)
+- [Original CS 340 Dashboard](https://github.com/EthanEdWright/ethanedwright.github.io/tree/main/artifacts/CS499_EnhancementOne/original)
 - [Original CS 300 Advising Program](https://github.com/EthanEdWright/ethanedwright.github.io/blob/main/artifacts/CS499_EnhancementTwo/CS300_OriginalArtifact.cpp)
 
 ---
