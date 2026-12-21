@@ -42,6 +42,13 @@ The enhancements demonstrate:
 - Detection of circular prerequisite relationships.
 - Improved handling of course data.
 
+### Application Demonstration
+
+![Image description](assets/images/course_plan.png)
+![Image description](assets/images/good_dependency_check.png)
+![Image description](assets/images/circular.png)
+![Image description](assets/images/missing.png)
+
 ### Source Code
 
 - [Original CS 300 Artifact](https://github.com/EthanEdWright/ethanedwright.github.io/blob/main/artifacts/CS499_EnhancementTwo/CS300_OriginalArtifact.cpp)
