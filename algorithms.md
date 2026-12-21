@@ -2,6 +2,7 @@
 layout: default
 title: Algorithms and Data Structures
 ---
+{% include navigation.html %}
 
 [← Return to Portfolio](index.html)
 
