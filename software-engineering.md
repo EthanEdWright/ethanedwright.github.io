@@ -43,7 +43,7 @@ The enhancements include:
 
 ### Source Code
 
-- [Original CS 340 Artifact](https://github.com/EthanEdWright/ethanedwright.github.io/tree/main/artifacts/CS499_EnhancementOne/original-working)
+- [Original CS 340 Artifact](https://github.com/EthanEdWright/ethanedwright.github.io/tree/main/artifacts/CS499_EnhancementOne/original)
 - [Enhanced Artifact](https://github.com/EthanEdWright/ethanedwright.github.io/tree/main/artifacts/CS499_EnhancementOne)
 
 ---
