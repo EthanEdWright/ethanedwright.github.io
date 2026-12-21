@@ -67,6 +67,11 @@ The database setup script was also successfully tested
 against a fresh MongoDB database, importing all 10,000
 records and preventing duplicate imports.
 
+### Application Demonstration
+
+![Image description](assets/images/performance.png)
+![Image description](assets/images/tests.png)
+
 ### Source Code
 
 - [Original CS 340 Artifact](https://github.com/EthanEdWright/ethanedwright.github.io/tree/main/artifacts/CS499_EnhancementThree/original)
