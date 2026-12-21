@@ -2,6 +2,7 @@
 layout: default
 title: Code Review
 ---
+{% include navigation.html %}
 
 [← Return to Portfolio](index.html)
 
